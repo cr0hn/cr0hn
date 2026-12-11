@@ -40,8 +40,30 @@ CISOs, CTOs, heads of security, AI teams and startups bring me in when their tea
 
 Earlier offensive tools, still in use: GoLismero, Plecost, enteletaor, nosqlinjection_wordlists, wordpress-docker-sec.
 
-## Elsewhere
+## Talks
 
-- Book: *Secure MCP. A practical guide for developers, software architects and tech leads*, co-written with Alfonso Muñoz.
-- Talks at RSA Conference and OWASP AppSec EU. Founder of Navaja Negra and the OWASP Madrid chapter.
-- Web: [danielalfocea.com](https://danielalfocea.com/en/) · LinkedIn: [garciagarciadaniel](https://www.linkedin.com/in/garciagarciadaniel/) · Email: me@danielalfocea.com
+- **RSA Conference** (San Francisco): *Spreading Application Security Ownership Across the Entire Organization*.
+- **OWASP AppSec EU** (Hamburg).
+- **CCN-CERT STIC Conference** (Spain's National Cryptologic Centre).
+- **RootedCON**, regular speaker: *MCP Enterprise Security: A Practical Architecture and Lessons to Avoid Being Pwned* and *When MCP goes Wrong* (2026), *From the Heaven to Hell in the CI/CD*, *Docker Might Not Be Your Friend: Trojanizing Docker Images*, *Broker & MQ Injection*.
+- Navaja Negra and CyberCamp (INCIBE). Founder of Navaja Negra and the OWASP Madrid chapter.
+
+## Book
+
+*Secure MCP. A practical guide for developers, software architects and tech leads*, co-written with Alfonso Muñoz.
+
+## Contact
+
+<a href="https://danielalfocea.com/en/"><img src="https://img.shields.io/badge/Website-danielalfocea.com-0F1E3D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D" alt="Website: danielalfocea.com"></a><br>
+<a href="https://www.linkedin.com/in/garciagarciadaniel/"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20Alfocea-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NXYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODYgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMiAyLjA2IDIuMDYgMCAwIDEgMCA0LjEyek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" alt="LinkedIn: Daniel Alfocea"></a><br>
+<a href="https://blog.danielalfocea.com/en/"><img src="https://img.shields.io/badge/Blog-blog.danielalfocea.com-0F1E3D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMTIgMjBoOSIvPjxwYXRoIGQ9Ik0xNi41IDMuNWEyLjEgMi4xIDAgMCAxIDMgM0w3IDE5bC00IDEgMS00eiIvPjwvc3ZnPg%3D%3D" alt="Blog: blog.danielalfocea.com"></a><br>
+<a href="https://pulse.danielalfocea.com/en/"><img src="https://img.shields.io/badge/Pulse-weekly%20radar%20on%20AI%20and%20security-0F1E3D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjYiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIyIi8%2BPHBhdGggZD0iTTEyIDEybDctNyIvPjwvc3ZnPg%3D%3D" alt="Pulse: weekly radar on AI and security"></a><br>
+<a href="mailto:me@danielalfocea.com"><img src="https://img.shields.io/badge/Email-me%40danielalfocea.com-0F1E3D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIyIiB5PSI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPHBhdGggZD0iTTIyIDZsLTEwIDdMMiA2Ii8%2BPC9zdmc%2B" alt="Email: me@danielalfocea.com"></a><br>
+
+<br>
+
+<p align="center"><strong>Shipping code or AI agents to production and nobody has reviewed what they can touch?</strong></p>
+
+<p align="center">
+<a href="mailto:me@danielalfocea.com?subject=Security%20for%20our%20team"><img src="https://img.shields.io/badge/Hire%20me-bring%20me%20into%20your%20team-FF7A28?style=for-the-badge&labelColor=0F1E3D&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIyIiB5PSI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPHBhdGggZD0iTTIyIDZsLTEwIDdMMiA2Ii8%2BPC9zdmc%2B" alt="Hire me: bring me into your team" height="56"></a>
+</p>
