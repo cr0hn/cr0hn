@@ -1,6 +1,6 @@
 # Daniel Alfocea (cr0hn)
 
-**MCP & AI agent security · Secure development · AI guardrails · Independent consultant**
+**Independent AI & Security Architect | Secure Software Development, AI Guardrails & MCP Security**
 
 I join engineering teams inside their secure development lifecycle so they can ship code, containers and AI agents without opening a security hole. Before going independent I was Principal Engineer in Santander's AI department, Cybersecurity Tech Lead at BBVA and responsible for an API security product at 42Crunch.
 
